@@ -36,7 +36,8 @@ AI-Prescription-Reader/
 ├── app.py                         # Flask app -- routes + glue only
 │
 ├── models/
-│   └── trocr_model/               # fine-tuned TrOCR weights (see below). For Full Model Please use this link https://drive.google.com/drive/folders/1F7ffOINYmz5Yenpi1CLVQyLvM22swCIH?usp=sharing
+│   └── trocr_model/               # fine-tuned TrOCR weights (see below). For Full Model Please
+-- use this link https://drive.google.com/drive/folders/1F7ffOINYmz5Yenpi1CLVQyLvM22swCIH?usp=sharing
 │
 ├── data/
 │   ├── sample_inputs/             # a handful of test crops you can try
